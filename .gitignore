@@ -1,0 +1,21 @@
+build/
+client
+server
+server_asan
+admin
+Dockerfile.gen
+test.Dockfile
+.env
+__pycache__/
+*.pyc
+uploads/
+*.log
+test_upload.txt
+
+# Cursor
+.cursor/
+.cursorignore
+.cursorindexingignore
+.cursorrules
+.cursor-tutor/
+*.mdc
